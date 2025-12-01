@@ -1,0 +1,430 @@
+#preloader{
+     background: white url(preloading.gif) no-repeat center;
+     height: 100%;
+     width: 100%;
+     position:fixed;
+     z-index:100;
+}
+
+body{
+    background-color: #95b5c2;
+    margin: 0;
+    padding: 0;
+}
+
+/*Main Home*/
+header{
+  background-color: #95b5c2;
+}
+
+.head{
+    width:100vw;
+    height:110vh;
+}
+
+.navbar{
+    display:flex;
+    padding: 50px;
+    background-color:#b39bc8;
+    border:solid 2px #e64398;
+    border-radius: 180px;
+    margin-left: 200px;
+    display:inline-block;
+    height:15px;
+    width:1100px;
+    padding:10px 15px 25px 5px;
+    margin-top:50px;
+    text-align: center;
+    position:fixed;
+    font-size:20px;
+}
+
+.navbar a{
+   color:black;
+   text-decoration: none;
+   font-weight: bold;
+   margin-left: 100px;
+   font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.the_button{
+    border-radius: 20px;
+    width: 100px;
+    height:30px;
+}
+
+.name{
+   position:absolute;
+   top:240px;
+   left:170px;
+   font-weight: bold;
+   font-size:6em;
+   color:#e64398;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.picture{ 
+   position:relative;
+   left:1000px;
+   height:600px;
+   top:130px;
+   border:5px solid #b39bc8;
+   border-radius: 180px;
+   background-color:#b39bc8;
+}
+
+.picture:hover{
+    background-color: #e64398;
+}
+
+.butterfly{
+    position:absolute;
+    top:180px;
+    height:100px;
+    width:100px;
+    animation: the_butterfly 5s linear infinite;
+}
+
+.butterfly2{
+    position:absolute;
+    top:600px;
+    height:100px;
+    width:100px;
+    animation: the_butterfly 5s linear infinite;
+} 
+
+@keyframes the_butterfly{
+    0%{ left:0%;}
+    100%{left:45%;}
+}
+
+/* About me*/
+#about_me{
+    background-color: #f172a1;
+    height:100vh;
+    color:black;
+}
+
+.picture2{
+   position:relative;
+   width:420px;
+   height:420px;
+   border:2px solid #b39bc8;
+   top:200px;
+   left:350px;
+   border-radius: 200px;
+}
+
+#about{
+    position:relative;
+    left:900px;
+    bottom:200px;
+}
+
+#about h1{
+    font-family: pacifico,sans-serif;
+}
+
+#h1:focus{
+    width:fit-content;
+    background-color:#95b5c2;
+}
+
+#about p{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#about p:focus{
+    width:fit-content;
+    background-color:#95b5c2;
+}
+
+/*skills*/
+
+#skills{
+    height:100vh;
+    width:100wh;
+    background-color:#b39bc8;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    align-items:center;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+#skill_head{
+   text-align: center;
+   font-weight: bold;
+   font-size:3em;
+   background-color: #f172a1;
+   border:5px solid #e64398;
+}
+
+#skill_head:hover{
+   transform:scale(1.1);
+   font-family: Pacifico,sans-serif;
+}
+
+.skill_border{
+    border:2px solid black;
+    background-color:#95b5c2;
+    color:#e64398;
+    display:inline-block;
+    border-radius:10px;
+    font-weight: bold;
+    color:black;
+    padding:5px;
+    font-size: 10px;
+    margin:30px;
+    align-items: center;
+}
+
+.skill_border:hover{
+    transform:scale(1.1);
+    background-color:#f172a1;
+}
+
+/*projects*/
+
+#Projects{
+    height:150vh;
+    width:100wh;
+    background-color:#f172a1;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items:center; 
+}
+
+.project_head{
+   text-align: center;
+   font-weight: bold;
+   font-size:3em;
+   font-family: pacifico,sans-serif;
+   background-color: #95b5c2;
+   border:5px solid #b39bc8;
+   border-radius: 100px;
+   width:500px;
+   height:100px;
+   position:relative ;
+   left:500px;
+   font-family:pacifico,sans-serif;
+}
+
+.projects_border img{
+    width:500px;
+    height:300px;
+    transition: 5s;
+}
+
+.projects_border:hover{
+   transform: scale(1.1);
+   border:3px solid #b39bc8;
+}
+
+.the_projects{
+    text-align: center;
+}
+
+#hobby_head{
+   text-align: center;
+   font-weight: bold;
+   font-size:3em;
+   background-color: #b39bc8;
+   border:5px solid #e64398;
+}
+
+#hobby_head:hover{
+   transform:scale(1.1);
+   font-family: Pacifico,sans-serif;
+}
+
+.projects_border{
+    border:2px solid black;
+    background-color:#95b5c2;
+    color:#e64398;
+    display:inline-block;
+    border-radius:10px;
+    font-weight: bold;
+    color:black;
+    padding:5px;
+    font-size: 10px;
+    margin:30px;
+    align-items: center;
+}
+
+/*hobbies*/
+
+.my_hobbies{
+    height:110vh;
+    width:100vw;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    align-items:center; 
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows:1fr 1fr 1fr;
+}
+
+.borders2{
+    border:2px solid #e64398;
+    background-color:#f172a1;
+    color:black;
+    display:inline-block;
+    border-radius:300px;
+    font-weight: bold;
+    padding:20px;
+    padding-left: 25px;
+    font-size: 15px;
+    margin:30px;
+    align-items:center; 
+    text-align:center;
+}
+
+.borders2 button{
+    display: inline-block;
+    background-color: #4a7a9d;
+    border:2px solid #4a7a9d;
+    border-radius: 20px;
+    height:20px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.reset {
+  background: #f2f2f2;
+  color: #000;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  height:50px;
+  width:70px;
+  position:relative;
+  bottom:10px;
+  left:600px;
+}
+
+.reset:hover {
+  background: #e64398;
+}
+
+/*Contact*/
+
+#Contact{
+    height:100vh;
+    background-color: #b39bc8;
+    text-align: center;
+    height:100vh;
+}
+
+.footer{
+   position:relative;
+   right:400px;
+   top:300px; 
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   font-size: 15px;
+}
+
+.logo{
+   display: flex;
+   position:relative;
+   left:150px;
+   top:300px;
+}
+
+.logo a{
+    padding: 20px 20px 20px 18px ;
+    border:2px solid #95b5c2; 
+    width: 20px;
+    border-radius:200px;
+    background-color: #f172a1;
+    margin:10px;
+    text-decoration: none;
+}
+
+.logo i{
+    align-items: center;
+    color:black;
+}
+
+article{
+   color:rgb(84, 84, 84);
+   position:relative;
+   right:400px; 
+   top: 350px;  
+}
+
+
+/* Restricting form width */
+form {
+    max-width: 500px;
+    position:relative;
+    left:700px;
+    bottom:150px;
+}
+
+/* --- Fieldset and Legend Styling --- */
+
+/* Styling the bordering box */
+fieldset {
+    border: 2px solid #4a7a9d; /* The blueish border color */
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+/* Styling the title that breaks the border */
+legend {
+    font-size: 1.5em;
+    color: #222;
+    padding: 0 10px;
+}
+
+/* --- Input and Label Styling --- */
+
+/* Wrapper for each input pair */
+.input-group {
+    margin-bottom: 20px;
+}
+
+/* Styling the labels */
+label {
+    display: block; /* Makes label appear above the input */
+    margin-bottom: 8px;
+    font-size: 1.2em;
+}
+
+/* Styling the input boxes */
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1em;
+    border: 2px solid #4a7a9d;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+/* Styling the placeholder text */
+::placeholder {
+    color: #888;
+}
+
+/* --- Button Styling --- */
+.submit-btn {
+    padding: 10px 25px;
+    font-size: 1.2em;
+    background-color: #e1e1e1;
+    border: 2px solid #4a7a9d;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/*moon*/
+
+.moon{
+    position:relative;
+    animation: the_moon 5s linear infinite;
+}
+
+@keyframes the_moon{
+    0%{left:0%;}
+    100%{left:100%;}
+}
